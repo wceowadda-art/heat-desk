@@ -1,66 +1,62 @@
 {
-  "updated": "2026-12-15T13:19:08.627781",
+  "updated": "2026-12-16T12:28:33.109623",
   "indexes": {
     "kospi": {
       "name": "코스피",
-      "close": 4939.89,
-      "chg": -3.73,
-      "date": "20261215",
+      "close": 5034.43,
+      "chg": 0.49,
+      "date": "20261216",
       "horizons": {
         "short": {
           "days": 5,
-          "score": 14.0,
+          "score": 23.3,
           "status": "잠잠함",
           "factors": {
-            "mom": 14.8,
-            "value": 8.0,
-            "high": 22.4,
-            "vola": 10.8
+            "mom": 24.4,
+            "value": 14.8,
+            "high": 30.4,
+            "vola": 23.6
           }
         },
         "mid": {
           "days": 20,
-          "score": 28.4,
+          "score": 29.0,
           "status": "잠잠함",
           "factors": {
             "mom": 37.2,
             "value": 27.2,
-            "high": 6.0,
-            "vola": 43.2
+            "high": 10.0,
+            "vola": 41.6
           }
         },
         "long": {
           "days": 60,
-          "score": 5.0,
+          "score": 6.3,
           "status": "잠잠함",
           "factors": {
-            "mom": 3.2,
+            "mom": 6.4,
             "value": 0.4,
-            "high": 2.4,
-            "vola": 14.0
+            "high": 4.0,
+            "vola": 14.4
           }
         }
       },
       "returns": {
-        "short": -7.29,
-        "mid": -0.58,
-        "long": -26.47
+        "short": -4.3,
+        "mid": -0.65,
+        "long": -25.03
       },
       "temperature": {
-        "score": 28.4,
+        "score": 29.0,
         "label": "공포",
         "breakdown": {
           "mom": 37.2,
           "value": 27.2,
-          "high": 6.0,
-          "vola": 43.2
+          "high": 10.0,
+          "vola": 41.6
         }
       },
       "temp_trend": [
-        {
-          "date": "20260805",
-          "score": 16.9
-        },
         {
           "date": "20260806",
           "score": 16.1
@@ -415,7 +411,11 @@
         },
         {
           "date": "20261215",
-          "score": 28.4
+          "score": 31.7
+        },
+        {
+          "date": "20261216",
+          "score": 29.0
         }
       ],
       "backtest": [
@@ -428,7 +428,7 @@
             },
             "60일": {
               "count": 53,
-              "avg_return": -8.8
+              "avg_return": -8.78
             },
             "6개월": {
               "count": 8,
@@ -444,8 +444,8 @@
           "bucket": "공포",
           "horizons": {
             "30일": {
-              "count": 293,
-              "avg_return": 2.5
+              "count": 294,
+              "avg_return": 2.49
             },
             "60일": {
               "count": 278,
@@ -456,8 +456,8 @@
               "avg_return": 17.29
             },
             "1년": {
-              "count": 226,
-              "avg_return": 37.69
+              "count": 227,
+              "avg_return": 37.65
             }
           }
         },
@@ -465,20 +465,20 @@
           "bucket": "중립",
           "horizons": {
             "30일": {
-              "count": 376,
+              "count": 375,
               "avg_return": 2.66
             },
             "60일": {
-              "count": 376,
-              "avg_return": 4.95
+              "count": 375,
+              "avg_return": 4.99
             },
             "6개월": {
-              "count": 370,
-              "avg_return": 14.8
+              "count": 369,
+              "avg_return": 14.88
             },
             "1년": {
-              "count": 323,
-              "avg_return": 34.64
+              "count": 322,
+              "avg_return": 34.76
             }
           }
         },
@@ -494,8 +494,8 @@
               "avg_return": 1.0
             },
             "6개월": {
-              "count": 272,
-              "avg_return": 10.93
+              "count": 273,
+              "avg_return": 10.74
             },
             "1년": {
               "count": 243,
@@ -528,64 +528,60 @@
     },
     "kosdaq": {
       "name": "코스닥",
-      "close": 724.04,
-      "chg": -1.38,
-      "date": "20261215",
+      "close": 733.91,
+      "chg": -0.89,
+      "date": "20261216",
       "horizons": {
         "short": {
           "days": 5,
-          "score": 43.9,
+          "score": 49.5,
           "status": "관찰 필요",
           "factors": {
-            "mom": 46.0,
-            "value": 63.2,
-            "high": 53.6,
-            "vola": 12.8
+            "mom": 61.2,
+            "value": 63.6,
+            "high": 62.0,
+            "vola": 11.2
           }
         },
         "mid": {
           "days": 20,
-          "score": 54.3,
+          "score": 54.9,
           "status": "관찰 필요",
           "factors": {
-            "mom": 86.0,
-            "value": 51.2,
-            "high": 30.4,
-            "vola": 49.6
+            "mom": 83.6,
+            "value": 52.0,
+            "high": 36.0,
+            "vola": 48.0
           }
         },
         "long": {
           "days": 60,
-          "score": 23.8,
+          "score": 24.8,
           "status": "잠잠함",
           "factors": {
             "mom": 36.4,
-            "value": 33.6,
-            "high": 10.8,
-            "vola": 14.4
+            "value": 34.4,
+            "high": 13.6,
+            "vola": 14.8
           }
         }
       },
       "returns": {
-        "short": -0.75,
-        "mid": 11.38,
-        "long": -11.27
+        "short": 1.28,
+        "mid": 10.73,
+        "long": -10.74
       },
       "temperature": {
-        "score": 54.3,
+        "score": 54.9,
         "label": "중립",
         "breakdown": {
-          "mom": 86.0,
-          "value": 51.2,
-          "high": 30.4,
-          "vola": 49.6
+          "mom": 83.6,
+          "value": 52.0,
+          "high": 36.0,
+          "vola": 48.0
         }
       },
       "temp_trend": [
-        {
-          "date": "20260805",
-          "score": 22.3
-        },
         {
           "date": "20260806",
           "score": 29.2
@@ -940,7 +936,11 @@
         },
         {
           "date": "20261215",
-          "score": 54.3
+          "score": 57.7
+        },
+        {
+          "date": "20261216",
+          "score": 54.9
         }
       ],
       "backtest": [
@@ -969,20 +969,20 @@
           "bucket": "공포",
           "horizons": {
             "30일": {
-              "count": 254,
-              "avg_return": -1.08
+              "count": 257,
+              "avg_return": -0.99
             },
             "60일": {
-              "count": 236,
-              "avg_return": -3.2
+              "count": 238,
+              "avg_return": -3.18
             },
             "6개월": {
-              "count": 187,
-              "avg_return": -3.56
+              "count": 190,
+              "avg_return": -3.4
             },
             "1년": {
-              "count": 153,
-              "avg_return": 4.95
+              "count": 155,
+              "avg_return": 5.06
             }
           }
         },
@@ -990,20 +990,20 @@
           "bucket": "중립",
           "horizons": {
             "30일": {
-              "count": 511,
-              "avg_return": -0.54
+              "count": 509,
+              "avg_return": -0.59
             },
             "60일": {
-              "count": 509,
-              "avg_return": -0.38
+              "count": 507,
+              "avg_return": -0.36
             },
             "6개월": {
-              "count": 502,
-              "avg_return": 0.85
+              "count": 500,
+              "avg_return": 0.78
             },
             "1년": {
-              "count": 455,
-              "avg_return": 8.13
+              "count": 454,
+              "avg_return": 8.05
             }
           }
         },
@@ -1011,20 +1011,20 @@
           "bucket": "탐욕",
           "horizons": {
             "30일": {
-              "count": 212,
-              "avg_return": 0.61
+              "count": 211,
+              "avg_return": 0.69
             },
             "60일": {
-              "count": 212,
-              "avg_return": 1.87
+              "count": 211,
+              "avg_return": 1.92
             },
             "6개월": {
-              "count": 209,
-              "avg_return": 8.2
+              "count": 208,
+              "avg_return": 8.32
             },
             "1년": {
-              "count": 196,
-              "avg_return": 8.14
+              "count": 195,
+              "avg_return": 8.21
             }
           }
         },
