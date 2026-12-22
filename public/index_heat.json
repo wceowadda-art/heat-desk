@@ -1,66 +1,62 @@
 {
-  "updated": "2026-12-22T02:29:36.575720",
+  "updated": "2026-12-23T00:36:50.159028",
   "indexes": {
     "kospi": {
       "name": "코스피",
-      "close": 5290.34,
-      "chg": 2.72,
-      "date": "20261221",
+      "close": 5173.41,
+      "chg": -2.21,
+      "date": "20261222",
       "horizons": {
         "short": {
           "days": 5,
-          "score": 44.4,
-          "status": "관찰 필요",
+          "score": 38.2,
+          "status": "잠잠함",
           "factors": {
-            "mom": 58.4,
-            "value": 33.2,
-            "high": 46.8,
-            "vola": 39.2
+            "mom": 59.6,
+            "value": 24.8,
+            "high": 39.2,
+            "vola": 29.2
           }
         },
         "mid": {
           "days": 20,
-          "score": 46.1,
-          "status": "관찰 필요",
+          "score": 38.6,
+          "status": "잠잠함",
           "factors": {
-            "mom": 72.8,
-            "value": 48.8,
-            "high": 26.0,
-            "vola": 36.8
+            "mom": 48.8,
+            "value": 48.0,
+            "high": 23.2,
+            "vola": 34.4
           }
         },
         "long": {
           "days": 60,
-          "score": 8.5,
+          "score": 6.6,
           "status": "잠잠함",
           "factors": {
-            "mom": 8.0,
+            "mom": 2.4,
             "value": 0.4,
-            "high": 10.0,
-            "vola": 15.6
+            "high": 7.6,
+            "vola": 16.0
           }
         }
       },
       "returns": {
-        "short": 3.1,
-        "mid": 12.36,
-        "long": -24.62
+        "short": 3.26,
+        "mid": 3.34,
+        "long": -26.94
       },
       "temperature": {
-        "score": 46.1,
-        "label": "중립",
+        "score": 38.6,
+        "label": "공포",
         "breakdown": {
-          "mom": 72.8,
-          "value": 48.8,
-          "high": 26.0,
-          "vola": 36.8
+          "mom": 48.8,
+          "value": 48.0,
+          "high": 23.2,
+          "vola": 34.4
         }
       },
       "temp_trend": [
-        {
-          "date": "20260811",
-          "score": 15.3
-        },
         {
           "date": "20260812",
           "score": 15.9
@@ -416,6 +412,10 @@
         {
           "date": "20261221",
           "score": 46.1
+        },
+        {
+          "date": "20261222",
+          "score": 38.6
         }
       ],
       "backtest": [
@@ -427,8 +427,8 @@
               "avg_return": -2.85
             },
             "60일": {
-              "count": 56,
-              "avg_return": -8.66
+              "count": 57,
+              "avg_return": -8.63
             },
             "6개월": {
               "count": 8,
@@ -473,12 +473,12 @@
               "avg_return": 4.97
             },
             "6개월": {
-              "count": 370,
-              "avg_return": 14.67
+              "count": 371,
+              "avg_return": 14.53
             },
             "1년": {
-              "count": 322,
-              "avg_return": 34.71
+              "count": 323,
+              "avg_return": 34.68
             }
           }
         },
@@ -486,20 +486,20 @@
           "bucket": "탐욕",
           "horizons": {
             "30일": {
-              "count": 271,
+              "count": 270,
               "avg_return": 0.67
             },
             "60일": {
-              "count": 271,
-              "avg_return": 1.25
+              "count": 270,
+              "avg_return": 1.3
             },
             "6개월": {
-              "count": 271,
-              "avg_return": 10.78
+              "count": 270,
+              "avg_return": 10.87
             },
             "1년": {
-              "count": 239,
-              "avg_return": 30.82
+              "count": 238,
+              "avg_return": 30.97
             }
           }
         },
@@ -528,64 +528,60 @@
     },
     "kosdaq": {
       "name": "코스닥",
-      "close": 759.19,
-      "chg": 1.64,
-      "date": "20261221",
+      "close": 744.27,
+      "chg": -1.97,
+      "date": "20261222",
       "horizons": {
         "short": {
           "days": 5,
-          "score": 59.0,
+          "score": 48.4,
           "status": "관찰 필요",
           "factors": {
-            "mom": 78.0,
-            "value": 64.8,
-            "high": 87.2,
-            "vola": 6.0
+            "mom": 55.2,
+            "value": 67.6,
+            "high": 66.4,
+            "vola": 4.4
           }
         },
         "mid": {
           "days": 20,
-          "score": 62.8,
+          "score": 59.9,
           "status": "관찰 필요",
           "factors": {
-            "mom": 96.0,
-            "value": 77.2,
-            "high": 43.2,
-            "vola": 34.8
+            "mom": 85.6,
+            "value": 80.0,
+            "high": 40.4,
+            "vola": 33.6
           }
         },
         "long": {
           "days": 60,
-          "score": 28.7,
+          "score": 26.9,
           "status": "잠잠함",
           "factors": {
-            "mom": 42.4,
-            "value": 36.4,
-            "high": 20.0,
-            "vola": 16.0
+            "mom": 36.0,
+            "value": 36.8,
+            "high": 16.8,
+            "vola": 18.0
           }
         }
       },
       "returns": {
-        "short": 3.41,
-        "mid": 19.47,
-        "long": -9.01
+        "short": 0.51,
+        "mid": 11.77,
+        "long": -11.87
       },
       "temperature": {
-        "score": 62.8,
-        "label": "탐욕",
+        "score": 59.9,
+        "label": "중립",
         "breakdown": {
-          "mom": 96.0,
-          "value": 77.2,
-          "high": 43.2,
-          "vola": 34.8
+          "mom": 85.6,
+          "value": 80.0,
+          "high": 40.4,
+          "vola": 33.6
         }
       },
       "temp_trend": [
-        {
-          "date": "20260811",
-          "score": 36.6
-        },
         {
           "date": "20260812",
           "score": 38.0
@@ -941,6 +937,10 @@
         {
           "date": "20261221",
           "score": 62.8
+        },
+        {
+          "date": "20261222",
+          "score": 59.9
         }
       ],
       "backtest": [
@@ -956,8 +956,8 @@
               "avg_return": 2.28
             },
             "6개월": {
-              "count": 24,
-              "avg_return": -1.08
+              "count": 25,
+              "avg_return": -1.69
             },
             "1년": {
               "count": 16,
@@ -969,20 +969,20 @@
           "bucket": "공포",
           "horizons": {
             "30일": {
-              "count": 269,
-              "avg_return": -0.65
+              "count": 270,
+              "avg_return": -0.67
             },
             "60일": {
-              "count": 248,
-              "avg_return": -3.22
+              "count": 250,
+              "avg_return": -3.2
             },
             "6개월": {
-              "count": 201,
-              "avg_return": -3.31
+              "count": 202,
+              "avg_return": -3.36
             },
             "1년": {
-              "count": 163,
-              "avg_return": 5.27
+              "count": 164,
+              "avg_return": 5.28
             }
           }
         },
@@ -990,20 +990,20 @@
           "bucket": "중립",
           "horizons": {
             "30일": {
-              "count": 498,
-              "avg_return": -0.67
+              "count": 496,
+              "avg_return": -0.66
             },
             "60일": {
-              "count": 498,
-              "avg_return": -0.2
+              "count": 496,
+              "avg_return": -0.16
             },
             "6개월": {
-              "count": 489,
-              "avg_return": 0.84
+              "count": 487,
+              "avg_return": 0.92
             },
             "1년": {
-              "count": 445,
-              "avg_return": 8.0
+              "count": 443,
+              "avg_return": 8.04
             }
           }
         },
@@ -1023,8 +1023,8 @@
               "avg_return": 8.63
             },
             "1년": {
-              "count": 199,
-              "avg_return": 8.21
+              "count": 200,
+              "avg_return": 8.07
             }
           }
         },
